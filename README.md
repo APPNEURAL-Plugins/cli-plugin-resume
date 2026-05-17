@@ -1,4 +1,4 @@
-# @appneural/plugin-resume
+# @appneural/cli-plugin-resume
 
 plugin-resume plugin for APPNEURAL CLI
 
